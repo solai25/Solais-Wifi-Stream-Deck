@@ -9,9 +9,9 @@ speakers, drive OBS Studio, switch lights, call web hooks, or run a whole sequen
 
 ### App Preview
 <div style="display: flex; gap: 16px; justify-content: center;">
-<img height="350" alt="App Preview" src="app_preview\preview_1.png"/>
-<img height="350" alt="App Preview" src="app_preview\preview_2.png"/>
-<img height="350" alt="App Preview" src="app_preview\preview_3.png"/>
+<img width="350" alt="App Preview" src="app_preview\preview_1.png"/>
+<img width="350" alt="App Preview" src="app_preview\preview_2.png"/>
+<img width="350" alt="App Preview" src="app_preview\preview_3.png"/>
 </div>
 
 ## Features
