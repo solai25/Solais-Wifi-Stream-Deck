@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Solai Deck">
+<meta name="theme-color" content="#0f1115">
+<link rel="icon" href="/icon-192.png">
+<link rel="apple-touch-icon" href="/icon.png">
+<link rel="manifest" href="/manifest.webmanifest">
+<link rel="stylesheet" href="/static/style.css">
+<title>Solai's Wifi Stream Deck</title>
+</head>
+<body>
+<div id="auth" hidden>
+  <div class="authbox">
+    <img src="/icon-192.png" alt="" class="authlogo">
+    <h2>Solai's Wifi Stream Deck</h2>
+    <p class="mut">Enter the PIN shown in the PC app to pair this device.</p>
+    <input id="pin" inputmode="numeric" pattern="[0-9]*" maxlength="8" autocomplete="one-time-code" placeholder="PIN">
+    <button id="pairBtn" class="btn">Connect</button>
+    <p id="authErr" class="err"></p>
+  </div>
+</div>
+<div id="app" hidden>
+  <header>
+    <img id="logo" src="/icon-192.png" alt="">
+    <h1 id="title">Solai's Wifi Stream Deck</h1>
+    <span id="dot" title="Connection"></span>
+    <span class="sp"></span>
+    <button id="btnEdit" class="ibtn" hidden aria-label="Edit">✎</button>
+    <button id="btnSet" class="ibtn" aria-label="Settings">⚙</button>
+  </header>
+  <div id="pills">
+    <button class="pill" id="pMic" hidden></button>
+    <button class="pill" id="pOut" hidden></button>
+    <span class="pill" id="pObs" hidden></span>
+    <button class="pill stop" id="pStop" hidden>■ Stop</button>
+  </div>
+  <nav id="tabs">
+    <button data-tab="deck">🎛 Deck</button><button data-tab="sounds">🔊 Sounds</button>
+    <button data-tab="audio">🎚 Audio</button><button data-tab="obs">🔴 OBS</button>
+  </nav>
+  <main id="view"></main>
+</div>
+<div id="sheet" class="sheet" hidden><div class="panel" id="panel"></div></div>
+<div id="toast" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

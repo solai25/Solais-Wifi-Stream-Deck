@@ -1,0 +1,5 @@
+# Everything is OPTIONAL. The core app (server, web UI, key injection, OBS, GUI) is pure standard library.
+segno>=1.6,<2        # QR code in the PC app
+miniaudio>=1.59,<2   # soundboard: MP3/OGG/FLAC, mixing, volume, output device routing (WAV-only without it)
+pystray>=0.19,<1     # system-tray icon (minimise to tray)
+Pillow>=10           # needed by pystray for the tray icon
